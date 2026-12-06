@@ -489,7 +489,7 @@ price_won_per_kg = original_price / mass_in_kg</pre>
   <p class="sum-p" style="top:288px">후보 질문이 뜨기까지 약 15초 소요<br>임베딩을 원인으로 봤지만 실제 병목은 텍스트 생성 <a href="#p14">(p. 14)</a></p>
   <div class="hr sum-hr" style="top:330px"></div>
   <div class="h sum-h" style="top:338px">개선한 점</div>
-  <p class="sum-p" style="top:365px">모델이 200 응답을 줘도 JSON이 중간에 잘려 오는 경우 발견<br>백엔드로 넘기기 전 스키마 검증 단계 추가</p>
+  <p class="sum-p" style="top:365px">200 응답에도 JSON이 잘려 502 발생, 원문과 사용 토큰으로 원인 확인<br>출력 토큰 한도 조정, 잘린 응답은 스키마 검증 후 공통 오류로 처리</p>
   <div class="hr sum-hr" style="top:408px"></div>
   <div class="h sum-h" style="top:415px">AI 모델 선정</div>
   <p class="sum-p" style="top:442px">같은 입력 10개 기준 첫 시도 성공 횟수 2.5 Flash 5번, 3.5 Flash 10번<br>단가는 더 높지만 재생성 횟수가 줄어 3.5 Flash 선택</p>
