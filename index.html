@@ -492,7 +492,7 @@ price_won_per_kg = original_price / mass_in_kg</pre>
   <p class="sum-p" style="top:211px">답변, 후보 질문, 단어 설명, 이미지 생성 API 구현<br>질문 임베딩 API와 주간 부모 리포트 Airflow DAG 담당</p>
   <div class="hr sum-hr" style="top:253px"></div>
   <div class="h sum-h" style="top:261px">기억에 남는 문제 해결</div>
-  <p class="sum-p" style="top:288px">후보 질문이 뜨기까지 약 15초 소요<br>임베딩을 원인으로 봤지만 실제 병목은 텍스트 생성 <a href="#p14">(p. 14)</a></p>
+  <p class="sum-p" style="top:288px">후보 질문이 뜨기까지 걸리던 16초를 4.62초로 단축<br>임베딩을 원인으로 봤지만 실제 병목은 텍스트 생성 <a href="#p14">(p. 14)</a></p>
   <div class="hr sum-hr" style="top:330px"></div>
   <div class="h sum-h" style="top:338px">개선한 점</div>
   <p class="sum-p" style="top:365px">200 응답에도 JSON이 잘려 502 발생, 원문과 사용 토큰으로 원인 확인<br>출력 토큰 한도 조정, 잘린 응답은 스키마 검증 후 공통 오류로 처리</p>
@@ -509,10 +509,10 @@ price_won_per_kg = original_price / mass_in_kg</pre>
   <div class="tl-line"></div>
   <div class="num" style="left:50px;top:151px">1</div>
   <div class="ts-h" style="top:151px">문제</div>
-  <div class="ts-p" style="top:187px"><p>아이가 질문 하나를 끝내고 다음 후보 질문 3개를 받기까지 약 15초 소요</p></div>
+  <div class="ts-p" style="top:187px"><p>아이가 질문 하나를 끝내고 다음 후보 질문을 받기까지 약 16초 소요</p></div>
   <div class="num" style="left:50px;top:259px">2</div>
   <div class="ts-h" style="top:259px">원인</div>
-  <div class="ts-p" style="top:295px"><p>임베딩 5개를 하나씩 호출하는 것을 원인으로 보고 동시 호출로 변경</p><p>줄어든 시간은 1초뿐, 대부분의 시간은 텍스트 생성에서 소요</p></div>
+  <div class="ts-p" style="top:295px"><p>임베딩 5개를 하나씩 호출하는 것을 원인으로 보고 동시 호출로 변경</p><p>바꾼 뒤에도 14초대, 대부분의 시간은 텍스트 생성에서 소요</p></div>
   <div class="num" style="left:50px;top:367px">3</div>
   <div class="ts-h" style="top:367px">해결</div>
   <div class="ts-p" style="top:403px"><p>처음 생성은 thinkingLevel low, 재생성만 medium으로 분리</p><p>재생성 요청 개수를 모자란 수보다 1개만 많게 줄이고, 5개 분야 테스트로 품질 확인</p></div>
@@ -520,13 +520,13 @@ price_won_per_kg = original_price / mass_in_kg</pre>
   <div class="num" style="left:601px;top:169px">4</div>
   <div class="ts-h" style="left:648px;top:169px;width:247px">결과</div>
   <div class="res-k" style="left:601px">Before</div>
-  <div class="res-k" style="left:763px">After (임베딩 병렬화)</div>
-  <div class="res-v" style="left:601px;width:144px;color:var(--blue-light)">약 15초</div>
+  <div class="res-k" style="left:763px">After</div>
+  <div class="res-v" style="left:601px;width:144px;color:var(--blue-light)">16.01초</div>
   <svg class="res-arrow" viewBox="0 0 14 24"><path d="M2 2 L12 12 L2 22 L6 12 Z" fill="#4A2A8C"/></svg>
-  <div class="res-v" style="left:763px;width:137px;color:var(--blue)">약 14초</div>
-  <p class="res-txt">병렬화 효과는 1초에 그쳐 텍스트 생성 쪽을 다시 분석</p>
+  <div class="res-v" style="left:763px;width:137px;color:var(--blue)">4.62초</div>
+  <p class="res-txt">5개 분야 비교에서 텍스트 생성 시간 평균 12.61초에서 3.75초로 단축</p>
   <div class="hr res-hr"></div>
-  <p class="res-note">thinkingLevel 변경 후 응답 시간은 기록이 없어 수치 미기재</p>
+  <p class="res-note">Before·After는 같은 질문으로 1회씩 측정<br>품질 검사 통과 수(후보 25개 중)는 거의 같음<br>관련성 23 → 23, 중복 없음 25 → 24</p>
   <div class="pno">14</div>
 </div></section>
 
