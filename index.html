@@ -200,17 +200,17 @@
   <div class="legend-k" style="left:72px;width:80px">수준 기준</div>
   <div class="chip" style="left:151px">능숙</div><div class="legend-v" style="left:215px">혼자서 기능 구현 가능</div>
   <div class="chip" style="left:407px">활용</div><div class="legend-v" style="left:470px">자료를 찾아보며 구현 가능</div>
-  <div class="chip" style="left:662px">학습</div><div class="legend-v" style="left:726px">학습했거나 간단히 사용해 봄</div>
+  <div class="chip" style="left:662px">학습</div><div class="legend-v" style="left:726px">학습 또는 간단한 사용 경험</div>
   <table class="skills">
     <colgroup><col style="width:187px"><col style="width:94px"><col></colgroup>
     <thead><tr><th>기술</th><th>수준</th><th>어느 수준까지 써봤나요?</th></tr></thead>
     <tbody>
-      <tr><td>Python</td><td>능숙</td><td>공공 API 수집기, FastAPI AI 서버, Django REST API를 만들었고 pytest로 테스트를 작성했습니다.</td></tr>
-      <tr><td>Apache Airflow</td><td>능숙</td><td>일일 배치와 Backfill DAG를 만들고, 재시도와 특정 날짜 재실행까지 설정했습니다.</td></tr>
-      <tr><td>Apache Spark</td><td>활용</td><td>PySpark로 중복 제거, 단위 환산, 집계 작업을 작성해 Standalone 클러스터에서 돌렸습니다.</td></tr>
-      <tr><td>HDFS · PostgreSQL</td><td>활용</td><td>원본과 정제 데이터를 날짜별 경로로 나눠 저장했고, Upsert로 중복 없이 적재했습니다.</td></tr>
-      <tr><td>Kafka</td><td>활용</td><td>실시간 체결 Producer와 클릭 이벤트 Consumer를 만들었습니다. 3주 프로젝트에서만 써 봤습니다.</td></tr>
-      <tr><td>Docker</td><td>활용</td><td>Docker Compose로 Airflow, Spark, Hadoop을 띄워 EC2 서버에 배포했습니다.</td></tr>
+      <tr><td>Python</td><td>능숙</td><td>공공 API 수집기, FastAPI AI 서버, Django REST API 개발, pytest 테스트 작성</td></tr>
+      <tr><td>Apache Airflow</td><td>능숙</td><td>일일 배치와 Backfill DAG 구현, 재시도와 특정 날짜 재실행 설정</td></tr>
+      <tr><td>Apache Spark</td><td>활용</td><td>PySpark로 중복 제거, 단위 환산, 집계 작업 작성 후 Standalone 클러스터에서 실행</td></tr>
+      <tr><td>HDFS · PostgreSQL</td><td>활용</td><td>원본과 정제 데이터를 날짜별 경로로 나눠 저장, Upsert로 중복 없는 적재</td></tr>
+      <tr><td>Kafka</td><td>활용</td><td>실시간 체결 Producer와 클릭 이벤트 Consumer 구현 (3주 프로젝트에서만 사용)</td></tr>
+      <tr><td>Docker</td><td>활용</td><td>Docker Compose로 Airflow, Spark, Hadoop을 띄워 EC2 서버에 배포</td></tr>
     </tbody>
   </table>
   <div class="pno">3</div>
@@ -248,23 +248,23 @@
 <section class="frame" id="p5"><div class="slide">
   <div class="eyebrow">PROJECT 01  ·  ① 한 장 요약</div>
   <h2 class="title gray">농담 (NONGDAM)</h2>
-  <p class="lead">공공 API의 가격, 경매, 날씨 데이터로 35개 품목의 도매가격을 7일 앞까지 예측하는 서비스입니다.</p>
+  <p class="lead">공공 API의 가격, 경매, 날씨 데이터로 35개 품목의 도매가격을 7일 앞까지 예측하는 서비스</p>
   <div class="meta"><b class="pur">기간  </b>2026.08 ~ 2026.11<span class="sep">     |     </span><b class="pur">인원  </b>6명<span class="sep">     |     </span><b class="pur">내 역할  </b>데이터 파이프라인<span class="sep">     |     </span><b class="pur">사용 기술  </b>Airflow, Spark, HDFS</div>
   <img class="shot" src="assets/nongdam-pipeline.jpg" alt="농담 데이터 파이프라인 구성도">
-  <div class="caption"><b class="pur">[캡션]&nbsp;</b>데이터가 흐르는 순서를 정리한 그림입니다</div>
+  <div class="caption"><b class="pur">[캡션]&nbsp;</b>데이터가 흐르는 순서를 정리한 그림</div>
   <img class="gh-icon" src="assets/icon-github.png" alt="">
   <div class="gh"><b class="pur">GitHub  </b><span data-gh="nongdam">업로드 후 링크 기재</span></div>
   <div class="h sum-h" style="top:184px">내가 구현한 주요 기능</div>
-  <p class="sum-p" style="top:211px">공공 API 수집기, 3년치 Backfill, Airflow 일일 배치를 만들었습니다.<br>Spark 정제 작업을 만들고, AI와 백엔드에 넘길 데이터 형식을 정했습니다.</p>
+  <p class="sum-p" style="top:211px">공공 API 수집기, 3년치 Backfill, Airflow 일일 배치 구현<br>Spark 정제 작업 구현, AI와 백엔드에 넘길 데이터 형식 정의</p>
   <div class="hr sum-hr" style="top:253px"></div>
   <div class="h sum-h" style="top:261px">기억에 남는 문제 해결</div>
-  <p class="sum-p" style="top:288px">3년치(36개월) 경매 데이터를 한 달씩 다시 정제하면 3시간이 넘게 걸렸습니다.<br>세 구간으로 나눠 병렬로 돌려 약 198분을 54분으로 줄였습니다. <a href="#p8">(p. 8)</a></p>
+  <p class="sum-p" style="top:288px">3년치(36개월) 경매 데이터를 한 달씩 다시 정제하면 3시간 이상 소요<br>세 구간 병렬 처리로 약 198분에서 54분으로 단축 <a href="#p8">(p. 8)</a></p>
   <div class="hr sum-hr" style="top:330px"></div>
   <div class="h sum-h" style="top:338px">결과와 배운 점</div>
-  <p class="sum-p" style="top:365px">35개 품목, 16개 지역의 가격, 출하량, 날씨 데이터를 매일 만듭니다.<br>같은 날짜를 다시 돌려도 결과가 같도록 만드는 데 가장 오래 걸렸습니다.</p>
+  <p class="sum-p" style="top:365px">35개 품목, 16개 지역의 가격, 출하량, 날씨 데이터를 매일 생성<br>같은 날짜를 다시 돌려도 결과가 같도록 만드는 작업에 가장 많은 시간 투입</p>
   <div class="hr sum-hr" style="top:408px"></div>
   <div class="h sum-h" style="top:415px">AI 활용</div>
-  <p class="sum-p" style="top:442px">구현 초안은 GPT(Codex)에, 코드 리뷰는 Claude에 맡겼습니다.<br>결과는 테스트와 실제 데이터로 제가 다시 확인했습니다. <a href="#p10">(p. 10)</a></p>
+  <p class="sum-p" style="top:442px">구현 초안은 GPT(Codex), 코드 리뷰는 Claude에 분담<br>결과는 테스트와 실제 데이터로 직접 재확인 <a href="#p10">(p. 10)</a></p>
   <div class="pno">5</div>
 </div></section>
 
@@ -291,18 +291,18 @@
   <div style="left:175px;top:383px;width:225px;height:16px;font-size:8.5px;color:var(--purple);text-align:center">HDFS 경로 · 스키마 · 완료 마커 계약</div>
   <div class="box" style="left:50px;top:409px;width:222px;height:52px"><b>AI 모델</b>CatBoost 학습·추론 (팀원)</div>
   <div class="box" style="left:303px;top:409px;width:222px;height:52px"><b>백엔드</b>PostgreSQL 동기화·서비스 API (팀원)</div>
-  <div style="left:50px;top:467px;width:475px;height:22px;font-size:10.5px;display:flex;align-items:center"><b class="pur">보라색</b>은 제가 맡은 부분,&nbsp;<b>회색</b>은 팀원 담당과 외부 데이터입니다</div>
+  <div style="left:50px;top:467px;width:475px;height:22px;font-size:10.5px;display:flex;align-items:center"><b class="pur">보라색</b>은 직접 맡은 부분,&nbsp;<b>회색</b>은 팀원 담당과 외부 데이터</div>
 
   <div class="h" style="left:558px;top:151px;width:353px;height:24px;display:flex;align-items:center">이 기술을 고른 이유</div>
   <div class="hr" style="left:558px;top:191px;width:351px"></div>
   <div class="why-h" style="top:202px">Apache Airflow</div>
-  <p class="why-p" style="top:220px">API가 하루 단위로 갱신돼서 스트리밍 대신 배치로 구성했습니다. 실행 순서, 재시도, 특정 날짜 재실행이 필요했습니다.</p>
+  <p class="why-p" style="top:220px">API가 하루 단위로 갱신되어 스트리밍 대신 배치로 구성<br>실행 순서, 재시도, 특정 날짜 재실행 관리 필요</p>
   <div class="hr" style="left:558px;top:286px;width:351px"></div>
   <div class="why-h" style="top:296px">HDFS (Bronze 원본 보관)</div>
-  <p class="why-p" style="top:314px">정제 규칙이 바뀌어도 API에서 다시 받지 않고 새로 만들 수 있게 원본을 남겼습니다. 서비스 DB에는 결과만 넣었습니다.</p>
+  <p class="why-p" style="top:314px">API 재호출 없이 다시 정제할 수 있도록 원본 보관<br>서비스 DB에는 결과만 적재</p>
   <div class="hr" style="left:558px;top:376px;width:351px"></div>
   <div class="why-h" style="top:386px">Apache Spark</div>
-  <p class="why-p" style="top:404px">경매 데이터 6,163만 행을 날짜와 월 단위로 반복해서 정제합니다. 36개월치를 다시 만드는 데 약 15분 걸렸습니다.</p>
+  <p class="why-p" style="top:404px">경매 데이터 6,163만 행을 날짜와 월 단위로 정제<br>규칙이 바뀔 때마다 36개월치를 다시 만들어야 해서 구간을 나눠 병렬 처리 <a href="#p8">(p. 8)</a></p>
   <div class="hr" style="left:558px;top:470px;width:351px"></div>
   <div class="pno">6</div>
 </div></section>
@@ -324,7 +324,7 @@
     if response.status_code == 403:
         self.stop("SERVICE_KEY_REJECTED")</pre>
   <div class="feat-h" style="left:50px">재개 가능한 API 수집기</div>
-  <p class="feat-p" style="left:50px">날짜, 시장, 품목별로 수집이 끝났는지 Manifest에 남겨서 다음 실행 때는 남은 부분만 호출합니다. 429가 오면 같은 키로 다시 시도하지 않고 멈춘 뒤 다른 키로 넘어갑니다.</p>
+  <p class="feat-p" style="left:50px">날짜, 시장, 품목별 수집 완료 여부를 Manifest에 기록해 다음 실행 때 남은 부분만 호출<br>429 응답 시 같은 키로 재시도하지 않고 중단 후 다른 키로 전환</p>
 
   <div class="code" style="left:345px"></div>
   <div class="code-f" style="left:357px">daily_silver_processing.py (DAG)</div>
@@ -338,7 +338,7 @@ report = {"status": "PASS",
           "empty_input": True,
           "row_count": 0, ...}</pre>
   <div class="feat-h" style="left:345px">휴장일까지 처리하는 일일 배치</div>
-  <p class="feat-p" style="left:345px">수집부터 정제, 집계, 서비스 반영까지 Airflow DAG로 순서를 묶었습니다. 거래가 없는 날은 실패로 보지 않고 빈 날로 기록한 뒤 다음 날짜로 넘어갑니다.</p>
+  <p class="feat-p" style="left:345px">수집부터 정제, 집계, 서비스 반영까지 Airflow DAG로 순서 연결<br>거래가 없는 날은 실패가 아닌 빈 날로 기록하고 다음 날짜로 진행</p>
 
   <div class="code" style="left:639px"></div>
   <div class="code-f" style="left:651px">build_price_silver.py (Spark)</div>
@@ -351,7 +351,7 @@ report = {"status": "PASS",
 # 0 이하 값은 제외하고 원/kg으로 재환산
 price_won_per_kg = original_price / mass_in_kg</pre>
   <div class="feat-h" style="left:639px">가격 단위를 원/kg으로 통일</div>
-  <p class="feat-p" style="left:639px">g, kg 단위는 바로 환산하고, 개나 포기 단위로 파는 12개 품목은 품종별, 계절별 무게표를 만들어 환산했습니다. 표에는 출처와 확인 날짜, 추정값 여부를 함께 적었습니다.</p>
+  <p class="feat-p" style="left:639px">g, kg 단위는 바로 환산, 개나 포기 단위로 파는 12개 품목은 품종별, 계절별 무게표로 환산<br>무게표에 출처, 확인 날짜, 추정값 여부 기록</p>
   <div class="pno">7</div>
 </div></section>
 
@@ -362,13 +362,13 @@ price_won_per_kg = original_price / mass_in_kg</pre>
   <div class="tl-line"></div>
   <div class="num" style="left:50px;top:151px">1</div>
   <div class="ts-h" style="top:151px">어떤 문제가 있었나요?</div>
-  <div class="ts-p" style="top:187px"><p>정제 규칙을 바꿀 때마다 3년치 경매 데이터(2023.08부터 2026.07까지 36개월)를 Silver부터 Gold까지 다시 만들어야 했는데, 한 달에 5~6분씩 걸려 전체로는 3시간이 넘었습니다.</p></div>
+  <div class="ts-p" style="top:187px"><p>정제 규칙을 바꿀 때마다 3년치 경매 데이터(2023.08부터 2026.07까지 36개월)를 Silver부터 Gold까지 다시 생성<br>한 달에 5~6분씩 걸려 전체 3시간 이상 소요</p></div>
   <div class="num" style="left:50px;top:259px">2</div>
   <div class="ts-h" style="top:259px">왜 생겼나요?</div>
-  <div class="ts-p" style="top:295px"><p>36개월을 한 달씩 순서대로 처리하고 있었습니다.</p><p>이 단계는 API를 다시 부르지 않고 저장된 원본만 읽기 때문에, 굳이 순서대로 돌릴 이유가 없었습니다.</p></div>
+  <div class="ts-p" style="top:295px"><p>36개월을 한 달씩 순서대로 처리하는 구조</p><p>API 재호출 없이 저장된 원본만 읽는 단계라 순서대로 돌릴 필요가 없는 작업</p></div>
   <div class="num" style="left:50px;top:367px">3</div>
   <div class="ts-h" style="top:367px">어떻게 해결했나요?</div>
-  <div class="ts-p" style="top:403px"><p>36개월을 1년씩 세 구간으로 나눠 컨테이너 3개가 동시에 처리했습니다.</p><p>각 컨테이너는 Spark 2코어, 메모리 3GB로 묶었습니다.</p></div>
+  <div class="ts-p" style="top:403px"><p>36개월을 1년씩 세 구간으로 나눠 컨테이너 3개에서 동시 처리</p><p>컨테이너마다 Spark 2코어, 메모리 3GB 할당</p></div>
   <div class="result"></div>
   <div class="num" style="left:601px;top:169px">4</div>
   <div class="ts-h" style="left:648px;top:169px;width:247px">얼마나 좋아졌나요?</div>
@@ -377,9 +377,9 @@ price_won_per_kg = original_price / mass_in_kg</pre>
   <div class="res-v" style="left:601px;width:144px;color:var(--blue-light)">약 198분</div>
   <svg class="res-arrow" viewBox="0 0 14 24"><path d="M2 2 L12 12 L2 22 L6 12 Z" fill="#4A2A8C"/></svg>
   <div class="res-v" style="left:763px;width:137px;color:var(--blue)">약 54분</div>
-  <p class="res-txt">36개월 전체 재처리 시간이 약 73% 줄어, 3.7배 정도 빨라졌습니다.</p>
+  <p class="res-txt">36개월 전체 재처리 시간 약 73% 감소, 속도 약 3.7배 향상</p>
   <div class="hr res-hr"></div>
-  <p class="res-note">월당 실측 시간의 중간값으로 계산했습니다. 순차는 5.5분×36개월, 병렬은 구간당 4.5분×12개월입니다.</p>
+  <p class="res-note">월당 실측 시간의 중간값으로 계산<br>순차 5.5분×36개월, 병렬 구간당 4.5분×12개월</p>
   <div class="pno">8</div>
 </div></section>
 
@@ -390,13 +390,13 @@ price_won_per_kg = original_price / mass_in_kg</pre>
   <div class="tl-line"></div>
   <div class="num" style="left:50px;top:151px">1</div>
   <div class="ts-h" style="top:151px">어떤 문제가 있었나요?</div>
-  <div class="ts-p" style="top:187px"><p>HDFS를 데이터 서버로 옮기려고 보니 복제수 2 기준 373.2GB가 필요했는데, 서버 디스크는 309GB였습니다.</p></div>
+  <div class="ts-p" style="top:187px"><p>HDFS를 데이터 서버로 옮기려면 복제수 2 기준 373.2GB 필요<br>서버 디스크는 309GB</p></div>
   <div class="num" style="left:50px;top:259px">2</div>
   <div class="ts-h" style="top:259px">왜 생겼나요?</div>
-  <div class="ts-p" style="top:295px"><p>원본 145.0GB와 정제본 40.8GB를 합쳐 186.6GB였습니다.</p><p>게다가 서버가 한 대뿐이라 복제본 두 개가 같은 디스크에 놓여, 복제로 얻는 안전성도 거의 없었습니다.</p></div>
+  <div class="ts-p" style="top:295px"><p>원본 145.0GB, 정제본 40.8GB를 포함해 전체 186.6GB, 복제수 2면 그 두 배 필요</p><p>서버가 한 대뿐이라 복제본 두 개가 같은 디스크에 놓여 복제로 얻는 안전성도 거의 없는 상태</p></div>
   <div class="num" style="left:50px;top:367px">3</div>
   <div class="ts-h" style="top:367px">어떻게 해결했나요?</div>
-  <div class="ts-p" style="top:403px"><p>이 서버에서는 복제수를 1로 낮췄습니다.</p><p>대신 어떤 데이터를 어디에 얼마나 보관하는지 문서로 남기고, 서비스에 필요한 결과만 PostgreSQL에 두었습니다.</p></div>
+  <div class="ts-p" style="top:403px"><p>이 서버에서는 복제수를 1로 조정</p><p>데이터별 보관 위치와 용량을 문서로 남기고, 서비스에 필요한 결과만 PostgreSQL에 적재</p></div>
   <div class="result"></div>
   <div class="num" style="left:601px;top:169px">4</div>
   <div class="ts-h" style="left:648px;top:169px;width:247px">얼마나 좋아졌나요?</div>
@@ -405,9 +405,9 @@ price_won_per_kg = original_price / mass_in_kg</pre>
   <div class="res-v" style="left:601px;width:144px;color:var(--blue-light)">373.2GB</div>
   <svg class="res-arrow" viewBox="0 0 14 24"><path d="M2 2 L12 12 L2 22 L6 12 Z" fill="#4A2A8C"/></svg>
   <div class="res-v" style="left:763px;width:137px;color:var(--blue)">186.6GB</div>
-  <p class="res-txt">필요한 용량이 절반으로 줄어서 309GB 서버에 데이터를 모두 옮겼습니다.</p>
+  <p class="res-txt">필요 용량이 절반으로 줄어 309GB 서버로 전체 데이터 이관</p>
   <div class="hr res-hr"></div>
-  <p class="res-note">복제수 1은 디스크가 고장 나면 복구가 어렵습니다. 규모를 키운다면 서버를 늘리거나 외부 백업부터 갖춰야 합니다.</p>
+  <p class="res-note">복제수 1은 디스크 고장 시 복구가 어려운 구성<br>규모를 키운다면 서버 증설이나 외부 백업이 먼저 필요</p>
   <div class="pno">9</div>
 </div></section>
 
@@ -417,16 +417,16 @@ price_won_per_kg = original_price / mass_in_kg</pre>
   <h2 class="title">AI 활용 &amp; 검증</h2>
   <div class="ai-ic" style="left:50px"><img src="assets/icon-chip.png" alt=""></div>
   <div class="ai-h" style="left:50px">어디에 썼나요?</div>
-  <div class="ai-p" style="left:50px"><p>설계 문서를 단계별로 나눠서 구현 초안은 GPT(Codex)에, 리뷰는 Claude에 맡겼습니다.</p><p>리뷰는 실제 코드와 테스트 결과만 보고 판단하도록 기준을 적어 두었습니다.</p></div>
+  <div class="ai-p" style="left:50px"><p>설계 문서를 단계별로 나눠 구현 초안은 GPT(Codex), 리뷰는 Claude에 분담</p><p>리뷰는 실제 코드와 테스트 결과만 보고 판단하도록 기준을 문서화</p></div>
   <div class="ai-ic" style="left:345px"><img src="assets/icon-pencil.png" alt=""></div>
   <div class="ai-h" style="left:345px">내가 직접 고친 부분은?</div>
-  <div class="ai-p" style="left:345px"><p>원본 데이터 검사가 중단될 때마다 AI는 중단 기준을 완화해서 다시 돌리자고 했습니다.</p><p>저는 원본에 단위가 섞여 있을 수 있다고 봤고, 기준을 완화하기 전에 원인부터 확인하자고 했습니다.</p></div>
+  <div class="ai-p" style="left:345px"><p>원본 데이터 검사가 중단될 때마다 AI는 중단 기준 완화 후 재실행을 제안</p><p>원본에 단위가 섞였을 가능성을 보고, 기준 완화 전에 원인 확인부터 진행</p></div>
   <div class="ai-ic" style="left:639px"><img src="assets/icon-check.png" alt=""></div>
   <div class="ai-h" style="left:639px">어떻게 확인했나요?</div>
-  <div class="ai-p" style="left:639px"><p>AI가 통과했다고 남긴 기록과 제가 다시 돌려 본 범위를 나눠서 적었습니다.</p><p>이상한 행은 금액, kg당 가격, 그날 중앙값과 비교해 단위 오류인지 직접 확인했습니다.</p></div>
+  <div class="ai-p" style="left:639px"><p>AI가 통과로 남긴 기록과 직접 다시 돌려 본 범위를 나눠 기록</p><p>이상한 행은 금액, kg당 가격, 그날 중앙값과 비교해 단위 오류 여부를 직접 확인</p></div>
   <div class="hr" style="left:50px;top:385px;width:859px"></div>
   <div class="h" style="left:50px;top:400px;width:859px;height:24px;display:flex;align-items:center">AI 활용으로 달라진 점</div>
-  <p style="left:50px;top:430px;width:859px;height:56px;font-size:12.5px;line-height:1.45">구현과 리뷰를 다른 모델에 맡기니 한쪽이 놓친 걸 다른 쪽이 찾아내는 경우가 있었습니다. 다만 단위 해석이나 휴장일 처리처럼 데이터의 의미가 걸린 결정은 AI에 맡기지 않고, 근거를 확인한 뒤 제가 직접 정했습니다.</p>
+  <p style="left:50px;top:430px;width:859px;height:56px;font-size:12.5px;line-height:1.45">구현과 리뷰를 다른 모델에 나눠 맡겨 한쪽이 놓친 문제를 다른 쪽에서 찾아내는 효과<br>단위 해석, 휴장일 처리처럼 데이터 의미가 걸린 결정은 AI에 맡기지 않고 근거 확인 후 직접 결정</p>
   <div class="pno">10</div>
 </div></section>
 
@@ -434,20 +434,20 @@ price_won_per_kg = original_price / mass_in_kg</pre>
 <section class="frame" id="p11"><div class="slide">
   <div class="eyebrow">PROJECT 02  ·  ① 한 장 요약</div>
   <h2 class="title gray">특허·주가 기반 종목 추천 서비스</h2>
-  <p class="lead">특허, 기업, 주가 데이터를 모아 사용자가 고른 관심 분야의 종목을 보여 주는 서비스입니다.</p>
+  <p class="lead">특허, 기업, 주가 데이터를 모아 사용자가 고른 관심 분야의 종목을 보여 주는 서비스</p>
   <div class="meta"><b class="pur">기간  </b>2026.06.05 ~ 2026.06.26<span class="sep">     |     </span><b class="pur">인원  </b>2명<span class="sep">     |     </span><b class="pur">내 역할  </b>데이터 수집, 백엔드<span class="sep">     |     </span><b class="pur">사용 기술  </b>Kafka, Airflow, Spark</div>
   <img class="shot" src="assets/patent-pipeline.jpg" alt="특허·주가 서비스 데이터 파이프라인 구성도">
-  <div class="caption"><b class="pur">[캡션]&nbsp;</b>주황색이 제가 만든 부분입니다</div>
+  <div class="caption"><b class="pur">[캡션]&nbsp;</b>주황색이 직접 만든 부분</div>
   <img class="gh-icon" src="assets/icon-github.png" alt="">
   <div class="gh"><b class="pur">GitHub  </b><span data-gh="patent">업로드 후 링크 기재</span></div>
   <div class="h sum-h" style="top:184px">내가 구현한 주요 기능</div>
-  <p class="sum-p" style="top:211px">실시간 체결 데이터를 받아 Kafka로 보내는 부분을 만들었습니다.<br>Airflow와 Spark로 분야별 점수를 계산하고 추천 API를 만들었습니다.</p>
+  <p class="sum-p" style="top:211px">실시간 체결 데이터를 받아 Kafka로 보내는 Producer 구현<br>Airflow와 Spark로 분야별 점수 계산, 추천 API 구현</p>
   <div class="hr sum-hr" style="top:253px"></div>
   <div class="h sum-h" style="top:261px">기억에 남는 문제 해결</div>
-  <p class="sum-p" style="top:288px">Kafka에는 있는데 일부 종목만 DB에 쌓이지 않았습니다.<br>단계별로 확인해 적재 순서 문제를 찾아 고쳤습니다. <a href="#p12">(p. 12)</a></p>
+  <p class="sum-p" style="top:288px">Kafka에는 있는데 일부 종목만 DB에 쌓이지 않는 문제<br>단계별로 추적해 적재 순서 문제를 찾아 해결 <a href="#p12">(p. 12)</a></p>
   <div class="hr sum-hr" style="top:330px"></div>
   <div class="h sum-h" style="top:338px">결과와 배운 점</div>
-  <p class="sum-p" style="top:365px">처음엔 API가 요청마다 HDFS 파일을 직접 읽어서 처리했습니다.<br>원본은 HDFS에, 조회용 데이터는 PostgreSQL에 두도록 바꿨습니다.</p>
+  <p class="sum-p" style="top:365px">초기에는 API가 요청마다 HDFS 파일을 직접 읽어서 처리<br>원본은 HDFS, 조회용 데이터는 PostgreSQL로 분리</p>
   <div class="pno">11</div>
 </div></section>
 
@@ -458,13 +458,13 @@ price_won_per_kg = original_price / mass_in_kg</pre>
   <div class="tl-line"></div>
   <div class="num" style="left:50px;top:151px">1</div>
   <div class="ts-h" style="top:151px">어떤 문제가 있었나요?</div>
-  <div class="ts-p" style="top:187px"><p>실시간 체결 데이터가 Kafka에는 잘 들어오는데, 일부 종목만 PostgreSQL 1분 집계 테이블에 쌓이지 않았습니다.</p></div>
+  <div class="ts-p" style="top:187px"><p>실시간 체결 데이터가 Kafka에는 들어오는데, 일부 종목만 PostgreSQL 1분 집계 테이블에 쌓이지 않는 문제</p></div>
   <div class="num" style="left:50px;top:259px">2</div>
   <div class="ts-h" style="top:259px">왜 생겼나요?</div>
-  <div class="ts-p" style="top:295px"><p>Producer 로그부터 DB까지 한 단계씩 확인했습니다.</p><p>Consumer가 시작할 때 종목 코드를 내부 ID로 바꾸는데, 기업정보가 아직 없는 종목은 데이터가 버려지고 있었습니다.</p></div>
+  <div class="ts-p" style="top:295px"><p>Producer 로그부터 DB까지 한 단계씩 확인</p><p>Consumer가 시작할 때 종목 코드를 내부 ID로 바꾸는데, 기업정보가 아직 없는 종목은 데이터가 버려지는 구조</p></div>
   <div class="num" style="left:50px;top:367px">3</div>
   <div class="ts-h" style="top:367px">어떻게 해결했나요?</div>
-  <div class="ts-p" style="top:403px"><p>DART 기업정보를 먼저 넣은 뒤 Consumer를 띄우도록 순서를 바꿨습니다.</p><p>매핑이 비어 있으면 경고 로그가 남게 하고, 실행 순서를 문서로 정리했습니다.</p></div>
+  <div class="ts-p" style="top:403px"><p>기업정보가 companies 테이블에 먼저 들어간 뒤 Consumer를 띄우도록 실행 순서 변경</p><p>원인과 실행 순서를 SETUP.md에 정리해 팀원과 공유</p></div>
   <div class="result"></div>
   <div class="num" style="left:601px;top:169px">4</div>
   <div class="ts-h" style="left:648px;top:169px;width:247px">얼마나 좋아졌나요?</div>
@@ -473,9 +473,9 @@ price_won_per_kg = original_price / mass_in_kg</pre>
   <div class="res-v" style="left:601px;width:144px;color:var(--blue-light)">일부 누락</div>
   <svg class="res-arrow" viewBox="0 0 14 24"><path d="M2 2 L12 12 L2 22 L6 12 Z" fill="#4A2A8C"/></svg>
   <div class="res-v" style="left:763px;width:137px;color:var(--blue)">정상 적재</div>
-  <p class="res-txt">빠졌던 종목의 1분 집계가 DB와 시세 API에서 조회되는 것까지 확인했습니다.</p>
+  <p class="res-txt">빠졌던 종목의 1분 집계가 DB와 시세 API에서 조회되는 것까지 확인</p>
   <div class="hr res-hr"></div>
-  <p class="res-note">Flink 코드는 팀원이 맡았습니다. 매핑에 실패한 데이터를 버리지 않고 따로 모아 두는 건 아직 못 했습니다.</p>
+  <p class="res-note">Flink 코드는 팀원 담당<br>매핑 실패 데이터 별도 보관은 미구현<br>매핑을 시작할 때만 읽어 새 종목 추가 시 재시작 필요</p>
   <div class="pno">12</div>
 </div></section>
 
@@ -483,23 +483,23 @@ price_won_per_kg = original_price / mass_in_kg</pre>
 <section class="frame" id="p13"><div class="slide">
   <div class="eyebrow">PROJECT 03  ·  ① 한 장 요약</div>
   <h2 class="title gray">Curio</h2>
-  <p class="lead">아이의 질문을 지식 그래프로 이어 주고, 다음에 궁금해할 질문을 제안하는 서비스입니다.</p>
+  <p class="lead">아이의 질문을 지식 그래프로 이어 주고, 다음에 궁금해할 질문을 제안하는 서비스</p>
   <div class="meta"><b class="pur">기간  </b>2026.07.06 ~ 2026.08.07<span class="sep">     |     </span><b class="pur">인원  </b>6명<span class="sep">     |     </span><b class="pur">내 역할  </b>AI 서버<span class="sep">     |     </span><b class="pur">사용 기술  </b>FastAPI, Gemini, Airflow</div>
   <img class="shot" src="assets/curio-graph.jpg" alt="Curio 지식 그래프 화면">
-  <div class="caption"><b class="pur">[캡션]&nbsp;</b>질문이 분야별로 이어진 그래프 화면입니다</div>
+  <div class="caption"><b class="pur">[캡션]&nbsp;</b>질문이 분야별로 이어진 그래프 화면</div>
   <img class="gh-icon" src="assets/icon-github.png" alt="">
   <div class="gh"><b class="pur">GitHub  </b><span data-gh="curio">업로드 후 링크 기재</span></div>
   <div class="h sum-h" style="top:184px">내가 구현한 주요 기능</div>
-  <p class="sum-p" style="top:211px">답변, 후보 질문, 단어 설명, 이미지 생성 API를 만들었습니다.<br>질문 임베딩 API와 주간 부모 리포트 Airflow DAG도 맡았습니다.</p>
+  <p class="sum-p" style="top:211px">답변, 후보 질문, 단어 설명, 이미지 생성 API 구현<br>질문 임베딩 API와 주간 부모 리포트 Airflow DAG 담당</p>
   <div class="hr sum-hr" style="top:253px"></div>
   <div class="h sum-h" style="top:261px">기억에 남는 문제 해결</div>
-  <p class="sum-p" style="top:288px">후보 질문이 뜨기까지 약 15초가 걸렸습니다.<br>임베딩이 원인인 줄 알았는데 텍스트 생성이 문제였습니다. <a href="#p14">(p. 14)</a></p>
+  <p class="sum-p" style="top:288px">후보 질문이 뜨기까지 약 15초 소요<br>임베딩을 원인으로 봤지만 실제 병목은 텍스트 생성 <a href="#p14">(p. 14)</a></p>
   <div class="hr sum-hr" style="top:330px"></div>
   <div class="h sum-h" style="top:338px">결과와 배운 점</div>
-  <p class="sum-p" style="top:365px">모델이 200 응답을 줘도 JSON이 중간에 잘려 오는 경우가 있었습니다.<br>그래서 응답을 백엔드로 넘기기 전에 스키마 검증을 한 번 더 거칩니다.</p>
+  <p class="sum-p" style="top:365px">모델이 200 응답을 줘도 JSON이 중간에 잘려 오는 경우 발견<br>백엔드로 넘기기 전 스키마 검증 단계 추가</p>
   <div class="hr sum-hr" style="top:408px"></div>
   <div class="h sum-h" style="top:415px">AI 모델 선정</div>
-  <p class="sum-p" style="top:442px">같은 입력 10개 중 첫 시도 성공은 2.5 Flash 5번, 3.5 Flash 10번이었습니다.<br>단가는 더 비싸도 다시 만드는 횟수가 줄어서 3.5 Flash를 골랐습니다.</p>
+  <p class="sum-p" style="top:442px">같은 입력 10개 기준 첫 시도 성공 횟수 2.5 Flash 5번, 3.5 Flash 10번<br>단가는 더 높지만 재생성 횟수가 줄어 3.5 Flash 선택</p>
   <div class="pno">13</div>
 </div></section>
 
@@ -510,13 +510,13 @@ price_won_per_kg = original_price / mass_in_kg</pre>
   <div class="tl-line"></div>
   <div class="num" style="left:50px;top:151px">1</div>
   <div class="ts-h" style="top:151px">어떤 문제가 있었나요?</div>
-  <div class="ts-p" style="top:187px"><p>아이가 질문 하나를 끝내고 다음 후보 질문 3개를 받기까지 약 15초가 걸렸습니다.</p></div>
+  <div class="ts-p" style="top:187px"><p>아이가 질문 하나를 끝내고 다음 후보 질문 3개를 받기까지 약 15초 소요</p></div>
   <div class="num" style="left:50px;top:259px">2</div>
   <div class="ts-h" style="top:259px">왜 생겼나요?</div>
-  <div class="ts-p" style="top:295px"><p>임베딩 5개를 하나씩 호출하는 게 원인인 줄 알고 동시에 호출하게 바꿨습니다.</p><p>그런데 1초만 줄었고, 시간 대부분은 텍스트 생성에서 쓰이고 있었습니다.</p></div>
+  <div class="ts-p" style="top:295px"><p>임베딩 5개를 하나씩 호출하는 것을 원인으로 보고 동시 호출로 변경</p><p>줄어든 시간은 1초뿐, 대부분의 시간은 텍스트 생성에서 소요</p></div>
   <div class="num" style="left:50px;top:367px">3</div>
   <div class="ts-h" style="top:367px">어떻게 해결했나요?</div>
-  <div class="ts-p" style="top:403px"><p>처음 만들 때는 thinkingLevel을 low로, 다시 만들 때만 medium으로 바꿨습니다.</p><p>다시 만드는 개수는 모자란 수보다 1개만 더 요청하게 줄였고, 5개 분야 테스트로 품질을 확인했습니다.</p></div>
+  <div class="ts-p" style="top:403px"><p>처음 생성은 thinkingLevel low, 재생성만 medium으로 분리</p><p>재생성 요청 개수를 모자란 수보다 1개만 많게 줄이고, 5개 분야 테스트로 품질 확인</p></div>
   <div class="result"></div>
   <div class="num" style="left:601px;top:169px">4</div>
   <div class="ts-h" style="left:648px;top:169px;width:247px">얼마나 좋아졌나요?</div>
@@ -525,9 +525,9 @@ price_won_per_kg = original_price / mass_in_kg</pre>
   <div class="res-v" style="left:601px;width:144px;color:var(--blue-light)">약 15초</div>
   <svg class="res-arrow" viewBox="0 0 14 24"><path d="M2 2 L12 12 L2 22 L6 12 Z" fill="#4A2A8C"/></svg>
   <div class="res-v" style="left:763px;width:137px;color:var(--blue)">약 14초</div>
-  <p class="res-txt">병렬화로 줄어든 건 1초였고, 그래서 텍스트 생성 쪽을 다시 들여다봤습니다.</p>
+  <p class="res-txt">병렬화 효과는 1초에 그쳐 텍스트 생성 쪽을 다시 분석</p>
   <div class="hr res-hr"></div>
-  <p class="res-note">thinkingLevel을 바꾼 뒤 응답 시간은 기록을 못 남겨서 숫자로 적지 않았습니다.</p>
+  <p class="res-note">thinkingLevel 변경 후 응답 시간은 기록이 없어 수치 미기재</p>
   <div class="pno">14</div>
 </div></section>
 
