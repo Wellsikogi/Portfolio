@@ -160,7 +160,6 @@
 <!-- 1. 표지 -->
 <section class="frame" id="p1"><div class="slide">
   <img class="cover-bg" src="assets/bg-gradient.png" alt="">
-  <div class="cover-field" style="top:47px"><div class="k">제출일</div><div>2026.12</div></div>
   <div class="cover-field" style="top:169px"><div class="k">지원 직무</div><div>데이터 엔지니어</div><div>백엔드 개발</div></div>
   <div class="cover-field" style="top:439px"><div class="k">이름</div><div>조준영</div></div>
   <div class="cover-kicker">IT PORTFOLIO</div>
@@ -203,7 +202,7 @@
   <div class="chip" style="left:662px">학습</div><div class="legend-v" style="left:726px">학습 또는 간단한 사용 경험</div>
   <table class="skills">
     <colgroup><col style="width:187px"><col style="width:94px"><col></colgroup>
-    <thead><tr><th>기술</th><th>수준</th><th>어느 수준까지 써봤나요?</th></tr></thead>
+    <thead><tr><th>기술</th><th>수준</th><th>사용 경험</th></tr></thead>
     <tbody>
       <tr><td>Python</td><td>활용</td><td>공공 API 수집기, FastAPI AI 서버, Django REST API 개발, pytest 테스트 작성</td></tr>
       <tr><td>Apache Airflow</td><td>활용</td><td>일일 배치와 Backfill DAG 구현, 재시도와 특정 날짜 재실행 설정</td></tr>
@@ -246,14 +245,12 @@
 
 <!-- 5. 농담 한 장 요약 -->
 <section class="frame" id="p5"><div class="slide">
-  <div class="eyebrow">PROJECT 01  ·  ① 한 장 요약</div>
+  <div class="eyebrow">PROJECT 01  ·  농담</div>
   <h2 class="title gray">농담 (NONGDAM)</h2>
   <p class="lead">공공 API의 가격, 경매, 날씨 데이터로 35개 품목의 도매가격을 7일 앞까지 예측하는 서비스</p>
   <div class="meta"><b class="pur">기간  </b>2026.08 ~ 2026.11<span class="sep">     |     </span><b class="pur">인원  </b>6명<span class="sep">     |     </span><b class="pur">내 역할  </b>데이터 파이프라인<span class="sep">     |     </span><b class="pur">사용 기술  </b>Airflow, Spark, HDFS</div>
   <img class="shot" src="assets/nongdam-pipeline.jpg" alt="농담 데이터 파이프라인 구성도">
-  <div class="caption"><b class="pur">[캡션]&nbsp;</b>데이터가 흐르는 순서를 정리한 그림</div>
-  <img class="gh-icon" src="assets/icon-github.png" alt="">
-  <div class="gh"><b class="pur">GitHub  </b><span data-gh="nongdam">업로드 후 링크 기재</span></div>
+  <div class="caption">데이터가 흐르는 순서를 정리한 그림</div>
   <div class="h sum-h" style="top:184px">내가 구현한 주요 기능</div>
   <p class="sum-p" style="top:211px">공공 API 수집기, 3년치 Backfill, Airflow 일일 배치 구현<br>Spark 정제 작업 구현, AI와 백엔드에 넘길 데이터 형식 정의</p>
   <div class="hr sum-hr" style="top:253px"></div>
@@ -270,7 +267,7 @@
 
 <!-- 6. 농담 구조와 기술 -->
 <section class="frame" id="p6"><div class="slide">
-  <div class="eyebrow">PROJECT 01  ·  ② 구조와 기술</div>
+  <div class="eyebrow">PROJECT 01  ·  농담</div>
   <h2 class="title">서비스 구조와 사용 기술</h2>
 
   <div class="box" style="left:50px;top:151px;width:222px;height:42px"><b>공공데이터포털</b>중도매·소매 가격, 전국 도매시장 경락 가격</div>
@@ -309,7 +306,7 @@
 
 <!-- 7. 농담 핵심 기능 -->
 <section class="frame" id="p7"><div class="slide">
-  <div class="eyebrow">PROJECT 01  ·  ③ 핵심 기능</div>
+  <div class="eyebrow">PROJECT 01  ·  농담</div>
   <h2 class="title">내가 만든 핵심 기능</h2>
 
   <div class="code" style="left:50px"></div>
@@ -357,21 +354,21 @@ price_won_per_kg = original_price / mass_in_kg</pre>
 
 <!-- 8. 농담 문제 해결 (1) -->
 <section class="frame" id="p8"><div class="slide">
-  <div class="eyebrow">PROJECT 01  ·  ④ 문제 해결</div>
+  <div class="eyebrow">PROJECT 01  ·  농담</div>
   <h2 class="title">문제 해결 경험 (트러블슈팅)</h2>
   <div class="tl-line"></div>
   <div class="num" style="left:50px;top:151px">1</div>
-  <div class="ts-h" style="top:151px">어떤 문제가 있었나요?</div>
+  <div class="ts-h" style="top:151px">문제</div>
   <div class="ts-p" style="top:187px"><p>정제 규칙을 바꿀 때마다 3년치 경매 데이터(2023.08부터 2026.07까지 36개월)를 Silver부터 Gold까지 다시 생성<br>한 달에 5~6분씩 걸려 전체 3시간 이상 소요</p></div>
   <div class="num" style="left:50px;top:259px">2</div>
-  <div class="ts-h" style="top:259px">왜 생겼나요?</div>
+  <div class="ts-h" style="top:259px">원인</div>
   <div class="ts-p" style="top:295px"><p>36개월을 한 달씩 순서대로 처리하는 구조</p><p>API 재호출 없이 저장된 원본만 읽는 단계라 순서대로 돌릴 필요가 없는 작업</p></div>
   <div class="num" style="left:50px;top:367px">3</div>
-  <div class="ts-h" style="top:367px">어떻게 해결했나요?</div>
+  <div class="ts-h" style="top:367px">해결</div>
   <div class="ts-p" style="top:403px"><p>36개월을 1년씩 세 구간으로 나눠 컨테이너 3개에서 동시 처리</p><p>컨테이너마다 Spark 2코어, 메모리 3GB 할당</p></div>
   <div class="result"></div>
   <div class="num" style="left:601px;top:169px">4</div>
-  <div class="ts-h" style="left:648px;top:169px;width:247px">얼마나 좋아졌나요?</div>
+  <div class="ts-h" style="left:648px;top:169px;width:247px">결과</div>
   <div class="res-k" style="left:601px">순차 (36개월)</div>
   <div class="res-k" style="left:763px">세 구간 병렬</div>
   <div class="res-v" style="left:601px;width:144px;color:var(--blue-light)">약 198분</div>
@@ -385,21 +382,21 @@ price_won_per_kg = original_price / mass_in_kg</pre>
 
 <!-- 9. 농담 문제 해결 (2) -->
 <section class="frame" id="p9"><div class="slide">
-  <div class="eyebrow">PROJECT 01  ·  ④ 문제 해결 (2)</div>
+  <div class="eyebrow">PROJECT 01  ·  농담</div>
   <h2 class="title">문제 해결 경험 (트러블슈팅)</h2>
   <div class="tl-line"></div>
   <div class="num" style="left:50px;top:151px">1</div>
-  <div class="ts-h" style="top:151px">어떤 문제가 있었나요?</div>
+  <div class="ts-h" style="top:151px">문제</div>
   <div class="ts-p" style="top:187px"><p>HDFS를 데이터 서버로 옮기려면 복제수 2 기준 373.2GB 필요<br>서버 디스크는 309GB</p></div>
   <div class="num" style="left:50px;top:259px">2</div>
-  <div class="ts-h" style="top:259px">왜 생겼나요?</div>
+  <div class="ts-h" style="top:259px">원인</div>
   <div class="ts-p" style="top:295px"><p>원본 145.0GB, 정제본 40.8GB를 포함해 전체 186.6GB, 복제수 2면 그 두 배 필요</p><p>서버가 한 대뿐이라 복제본 두 개가 같은 디스크에 놓여 복제로 얻는 안전성도 거의 없는 상태</p></div>
   <div class="num" style="left:50px;top:367px">3</div>
-  <div class="ts-h" style="top:367px">어떻게 해결했나요?</div>
+  <div class="ts-h" style="top:367px">해결</div>
   <div class="ts-p" style="top:403px"><p>이 서버에서는 복제수를 1로 조정</p><p>데이터별 보관 위치와 용량을 문서로 남기고, 서비스에 필요한 결과만 PostgreSQL에 적재</p></div>
   <div class="result"></div>
   <div class="num" style="left:601px;top:169px">4</div>
-  <div class="ts-h" style="left:648px;top:169px;width:247px">얼마나 좋아졌나요?</div>
+  <div class="ts-h" style="left:648px;top:169px;width:247px">결과</div>
   <div class="res-k" style="left:601px">Before</div>
   <div class="res-k" style="left:763px">After</div>
   <div class="res-v" style="left:601px;width:144px;color:var(--blue-light)">373.2GB</div>
@@ -413,16 +410,16 @@ price_won_per_kg = original_price / mass_in_kg</pre>
 
 <!-- 10. 농담 AI 활용 -->
 <section class="frame" id="p10"><div class="slide">
-  <div class="eyebrow">PROJECT 01  ·  ⑤ AI 활용 &amp; 검증</div>
+  <div class="eyebrow">PROJECT 01  ·  농담</div>
   <h2 class="title">AI 활용 &amp; 검증</h2>
   <div class="ai-ic" style="left:50px"><img src="assets/icon-chip.png" alt=""></div>
-  <div class="ai-h" style="left:50px">어디에 썼나요?</div>
+  <div class="ai-h" style="left:50px">활용 범위</div>
   <div class="ai-p" style="left:50px"><p>설계 문서를 단계별로 나눠 구현 초안은 GPT(Codex), 리뷰는 Claude에 분담</p><p>리뷰는 실제 코드와 테스트 결과만 보고 판단하도록 기준을 문서화</p></div>
   <div class="ai-ic" style="left:345px"><img src="assets/icon-pencil.png" alt=""></div>
-  <div class="ai-h" style="left:345px">내가 직접 고친 부분은?</div>
+  <div class="ai-h" style="left:345px">직접 판단한 부분</div>
   <div class="ai-p" style="left:345px"><p>원본 데이터 검사가 중단될 때마다 AI는 중단 기준 완화 후 재실행을 제안</p><p>원본에 단위가 섞였을 가능성을 보고, 기준 완화 전에 원인 확인부터 진행</p></div>
   <div class="ai-ic" style="left:639px"><img src="assets/icon-check.png" alt=""></div>
-  <div class="ai-h" style="left:639px">어떻게 확인했나요?</div>
+  <div class="ai-h" style="left:639px">검증 방법</div>
   <div class="ai-p" style="left:639px"><p>AI가 통과로 남긴 기록과 직접 다시 돌려 본 범위를 나눠 기록</p><p>이상한 행은 금액, kg당 가격, 그날 중앙값과 비교해 단위 오류 여부를 직접 확인</p></div>
   <div class="hr" style="left:50px;top:385px;width:859px"></div>
   <div class="h" style="left:50px;top:400px;width:859px;height:24px;display:flex;align-items:center">AI 활용으로 달라진 점</div>
@@ -432,14 +429,12 @@ price_won_per_kg = original_price / mass_in_kg</pre>
 
 <!-- 11. 특허·주가 한 장 요약 -->
 <section class="frame" id="p11"><div class="slide">
-  <div class="eyebrow">PROJECT 02  ·  ① 한 장 요약</div>
+  <div class="eyebrow">PROJECT 02  ·  특허·주가 종목 추천</div>
   <h2 class="title gray">특허·주가 기반 종목 추천 서비스</h2>
   <p class="lead">특허, 기업, 주가 데이터를 모아 사용자가 고른 관심 분야의 종목을 보여 주는 서비스</p>
   <div class="meta"><b class="pur">기간  </b>2026.06.05 ~ 2026.06.26<span class="sep">     |     </span><b class="pur">인원  </b>2명<span class="sep">     |     </span><b class="pur">내 역할  </b>데이터 수집, 백엔드<span class="sep">     |     </span><b class="pur">사용 기술  </b>Kafka, Airflow, Spark</div>
   <img class="shot" src="assets/patent-pipeline.jpg" alt="특허·주가 서비스 데이터 파이프라인 구성도">
-  <div class="caption"><b class="pur">[캡션]&nbsp;</b>주황색이 직접 만든 부분</div>
-  <img class="gh-icon" src="assets/icon-github.png" alt="">
-  <div class="gh"><b class="pur">GitHub  </b><span data-gh="patent">업로드 후 링크 기재</span></div>
+  <div class="caption">주황색이 직접 만든 부분</div>
   <div class="h sum-h" style="top:184px">내가 구현한 주요 기능</div>
   <p class="sum-p" style="top:211px">실시간 체결 데이터를 받아 Kafka로 보내는 Producer 구현<br>Airflow와 Spark로 분야별 점수 계산, 추천 API 구현</p>
   <div class="hr sum-hr" style="top:253px"></div>
@@ -453,21 +448,21 @@ price_won_per_kg = original_price / mass_in_kg</pre>
 
 <!-- 12. 특허·주가 문제 해결 -->
 <section class="frame" id="p12"><div class="slide">
-  <div class="eyebrow">PROJECT 02  ·  ② 문제 해결</div>
+  <div class="eyebrow">PROJECT 02  ·  특허·주가 종목 추천</div>
   <h2 class="title">문제 해결 경험 (트러블슈팅)</h2>
   <div class="tl-line"></div>
   <div class="num" style="left:50px;top:151px">1</div>
-  <div class="ts-h" style="top:151px">어떤 문제가 있었나요?</div>
+  <div class="ts-h" style="top:151px">문제</div>
   <div class="ts-p" style="top:187px"><p>실시간 체결 데이터가 Kafka에는 들어오는데, 일부 종목만 PostgreSQL 1분 집계 테이블에 쌓이지 않는 문제</p></div>
   <div class="num" style="left:50px;top:259px">2</div>
-  <div class="ts-h" style="top:259px">왜 생겼나요?</div>
+  <div class="ts-h" style="top:259px">원인</div>
   <div class="ts-p" style="top:295px"><p>Producer 로그부터 DB까지 한 단계씩 확인</p><p>Consumer가 시작할 때 종목 코드를 내부 ID로 바꾸는데, 기업정보가 아직 없는 종목은 데이터가 버려지는 구조</p></div>
   <div class="num" style="left:50px;top:367px">3</div>
-  <div class="ts-h" style="top:367px">어떻게 해결했나요?</div>
+  <div class="ts-h" style="top:367px">해결</div>
   <div class="ts-p" style="top:403px"><p>기업정보가 companies 테이블에 먼저 들어간 뒤 Consumer를 띄우도록 실행 순서 변경</p><p>원인과 실행 순서를 SETUP.md에 정리해 팀원과 공유</p></div>
   <div class="result"></div>
   <div class="num" style="left:601px;top:169px">4</div>
-  <div class="ts-h" style="left:648px;top:169px;width:247px">얼마나 좋아졌나요?</div>
+  <div class="ts-h" style="left:648px;top:169px;width:247px">결과</div>
   <div class="res-k" style="left:601px">Before</div>
   <div class="res-k" style="left:763px">After</div>
   <div class="res-v" style="left:601px;width:144px;color:var(--blue-light)">일부 누락</div>
@@ -481,14 +476,12 @@ price_won_per_kg = original_price / mass_in_kg</pre>
 
 <!-- 13. Curio 한 장 요약 -->
 <section class="frame" id="p13"><div class="slide">
-  <div class="eyebrow">PROJECT 03  ·  ① 한 장 요약</div>
+  <div class="eyebrow">PROJECT 03  ·  Curio</div>
   <h2 class="title gray">Curio</h2>
   <p class="lead">아이의 질문을 지식 그래프로 이어 주고, 다음에 궁금해할 질문을 제안하는 서비스</p>
   <div class="meta"><b class="pur">기간  </b>2026.07.06 ~ 2026.08.07<span class="sep">     |     </span><b class="pur">인원  </b>6명<span class="sep">     |     </span><b class="pur">내 역할  </b>AI 서버<span class="sep">     |     </span><b class="pur">사용 기술  </b>FastAPI, Gemini, Airflow</div>
   <img class="shot" src="assets/curio-graph.jpg" alt="Curio 지식 그래프 화면">
-  <div class="caption"><b class="pur">[캡션]&nbsp;</b>질문이 분야별로 이어진 그래프 화면</div>
-  <img class="gh-icon" src="assets/icon-github.png" alt="">
-  <div class="gh"><b class="pur">GitHub  </b><span data-gh="curio">업로드 후 링크 기재</span></div>
+  <div class="caption">질문이 분야별로 이어진 그래프 화면</div>
   <div class="h sum-h" style="top:184px">내가 구현한 주요 기능</div>
   <p class="sum-p" style="top:211px">답변, 후보 질문, 단어 설명, 이미지 생성 API 구현<br>질문 임베딩 API와 주간 부모 리포트 Airflow DAG 담당</p>
   <div class="hr sum-hr" style="top:253px"></div>
@@ -505,21 +498,21 @@ price_won_per_kg = original_price / mass_in_kg</pre>
 
 <!-- 14. Curio 문제 해결 -->
 <section class="frame" id="p14"><div class="slide">
-  <div class="eyebrow">PROJECT 03  ·  ② 문제 해결</div>
+  <div class="eyebrow">PROJECT 03  ·  Curio</div>
   <h2 class="title">문제 해결 경험 (트러블슈팅)</h2>
   <div class="tl-line"></div>
   <div class="num" style="left:50px;top:151px">1</div>
-  <div class="ts-h" style="top:151px">어떤 문제가 있었나요?</div>
+  <div class="ts-h" style="top:151px">문제</div>
   <div class="ts-p" style="top:187px"><p>아이가 질문 하나를 끝내고 다음 후보 질문 3개를 받기까지 약 15초 소요</p></div>
   <div class="num" style="left:50px;top:259px">2</div>
-  <div class="ts-h" style="top:259px">왜 생겼나요?</div>
+  <div class="ts-h" style="top:259px">원인</div>
   <div class="ts-p" style="top:295px"><p>임베딩 5개를 하나씩 호출하는 것을 원인으로 보고 동시 호출로 변경</p><p>줄어든 시간은 1초뿐, 대부분의 시간은 텍스트 생성에서 소요</p></div>
   <div class="num" style="left:50px;top:367px">3</div>
-  <div class="ts-h" style="top:367px">어떻게 해결했나요?</div>
+  <div class="ts-h" style="top:367px">해결</div>
   <div class="ts-p" style="top:403px"><p>처음 생성은 thinkingLevel low, 재생성만 medium으로 분리</p><p>재생성 요청 개수를 모자란 수보다 1개만 많게 줄이고, 5개 분야 테스트로 품질 확인</p></div>
   <div class="result"></div>
   <div class="num" style="left:601px;top:169px">4</div>
-  <div class="ts-h" style="left:648px;top:169px;width:247px">얼마나 좋아졌나요?</div>
+  <div class="ts-h" style="left:648px;top:169px;width:247px">결과</div>
   <div class="res-k" style="left:601px">Before</div>
   <div class="res-k" style="left:763px">After (임베딩 병렬화)</div>
   <div class="res-v" style="left:601px;width:144px;color:var(--blue-light)">약 15초</div>
